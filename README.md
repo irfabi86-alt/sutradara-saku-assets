@@ -1,11 +1,11 @@
 # Sutradara Saku Assets
 
-Paket aset untuk skill animasi Sutradara Saku: tekstur ambientCG (CC0), skybox Kenney (CC0), dan AllModels.blend.
+Paket aset untuk skill animasi Sutradara Saku: 50 aset ambientCG (CC0), skybox Kenney (CC0), AllModels.blend, dan 8 paket model dari Drive (Ultimate Stylized Nature, Ultimate Animated Animals, Furniture Pack, Train Pack, Buildings Pack x2, Animated Men/Women Characters).
 
-## Menggabungkan kembali
-```
-cat sutradara-saku-assets.zip.part* > sutradara-saku-assets.zip
-sha256sum -c SHA256SUMS.txt   # opsional, cek bagian-bagiannya
-unzip sutradara-saku-assets.zip
-```
-Isi zip: folder `sutradara-saku-assets/` berisi aset per kategori dan `DAFTAR-ASET.txt` (nama, kategori, URL sumber, lisensi).
+Zip lengkap dipecah jadi bagian-bagian 20 MB karena batas unggah GitHub. Gabungkan kembali:
+
+    cat sutradara-saku-assets.zip.part* > sutradara-saku-assets.zip
+    sha256sum -c SHA256SUMS.txt
+    unzip sutradara-saku-assets.zip
+
+Di dalamnya ada folder sutradara-saku-assets/ berisi ambientcg/, drive/, kenney_skyboxes.zip, AllModels.blend, dan DAFTAR-ASET.txt.
